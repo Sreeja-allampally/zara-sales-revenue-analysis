@@ -51,9 +51,13 @@ Examines revenue contributions by material, season, and gender, alongside price 
 - Consider targeted promotional strategies across customer segments.
 - Use store placement performance to inform merchandising decisions.
 
+
 ## Dataset
-Source: Kaggle
-(Dataset link to be added)
+- Source: [Zara Sales for EDA](https://www.kaggle.com/datasets/marixe/zara-sales-for-eda)
+- Platform: Kaggle
+- Author: marixe
+
+This project uses a publicly available dataset created for exploratory data analysis. Findings are based on the provided dataset and do not represent verified corporate sales figures.
 
 ## Project Files
 - Interactive Tableau workbook (.twbx)
